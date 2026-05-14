@@ -1,0 +1,50 @@
+.contact {
+  min-height: 100vh;
+  background-color: #e6e6e6;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; 
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', sans-serif, system-ui;
+  font-weight: 200;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.instagram, 
+.mail, 
+.purchase {
+  text-decoration: none;
+  color: #ffffff;
+  width: 60vw; 
+  text-align: center;
+  padding: 5px 0; /* Увеличил область нажатия, на мобилках так удобнее */
+  border: none;
+  background: transparent;
+  font: inherit;
+  display: block;
+  -webkit-tap-highlight-color: transparent; /* Убирает синюю вспышку при нажатии на мобилках */
+}
+
+.mail {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  outline: none;
+}
+
+.mail span {
+  display: block;
+  width: 100%;
+  pointer-events: none; /* Чтобы нажатие шло сразу на кнопку */
+}
+
+/* dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd */
+
+.instagram, .mail, .purchase {
+  padding: 15px 0;
+  background-color: #646464; /* Чуть светлее фона для объема */
+  border-radius: 2px; /* Почти острые углы */
+}

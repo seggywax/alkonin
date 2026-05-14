@@ -1,0 +1,133 @@
+.work-detail-page {
+  padding: 40px 5vw 20px; /* Отступ сверху, чтобы Navbar не перекрывал контент */
+  background-color: #ffffff;
+  color: #000000;
+  min-height: 100vh;
+}
+
+.back-btn {
+  background: #646464;
+  border: none;
+  color: #ffffff;
+  padding: 8px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #333333;
+  color: #ffffff; /* Поменял на белый, чтобы текст было видно при ховере */
+}
+
+.work-layout {
+  display: grid;
+  gap: 40px;
+  grid-template-columns: 1fr;
+}
+
+.work-info-col {
+  position: relative;
+  top: 0;
+  height: fit-content;
+}
+
+.work-info-col h1 {
+  font-size: 3rem;
+  line-height: 2.9rem;
+  margin-bottom: 20px;
+}
+
+.meta p {
+  margin: 5px 0;
+  opacity: 0.8;
+}
+
+.desc {
+  margin-top: 30px;
+  line-height: 1.6;
+}
+
+.work-images-col img {
+  width: 100%;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.images-slider {
+  display: flex;
+  overflow-x: auto;         /* Включаем горизонтальный скролл */
+  scroll-snap-type: x mandatory; /* Включаем "прилипание" по горизонтали */
+  scroll-behavior: smooth;
+  gap: 10px;                /* Расстояние между фото */
+  scrollbar-width: none;    /* Скрываем скроллбар в Firefox */
+}
+
+.images-slider::-webkit-scrollbar {
+  display: none;            /* Скрываем скроллбар в Chrome/Safari */
+}
+
+/* Каждый отдельный слайд */
+.slide {
+  min-width: 100%;          /* Каждый слайд занимает всю ширину колонки */
+  scroll-snap-align: center; /* Слайд всегда центрируется при остановке */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slide img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;      /* Чтобы фото не обрезалось */
+  max-height: 80vh;         /* Чтобы фото не было выше экрана */
+}
+
+.slider-hint {
+  text-align: center;
+  font-size: 0.8rem;
+  opacity: 0.5;
+  margin-top: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ========================================== */
+/* НАСТРОЙКА КАСTОМНОГО PHOTOSWIPE          */
+/* ========================================== */
+
+/* Фирменный фон для оверлея */
+
+.pswp__bg {
+  background: #4d4d4d !important;
+}
+
+.pswp__button--close svg,
+.pswp__button--zoom svg {
+  opacity: 1 !important;
+  fill: #ffffff !important;
+}
+
+button.pswp__button--arrow--prev { left: 10px !important; fill: #000000 !important;}
+button.pswp__button--arrow--next { right: 10px !important; }
+
+button.pswp__button--arrow--prev svg,
+button.pswp__button--arrow--next svg {fill: #000000;}
+
+.pswp__button svg {
+  width: 42px !important;
+  height: 42px !important;
+  opacity: 0.4;
+  transition: opacity 0.2s;
+  display: block;
+  margin: auto;
+  stroke: none !important;
+}
+
+.pswp__button svg * {
+  stroke: none !important;
+}
+
+/* Яркость при клике/тапе */
+.pswp__button:active svg {
+  opacity: 1 !important;
+}

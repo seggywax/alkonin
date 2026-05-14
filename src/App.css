@@ -1,0 +1,214 @@
+body {
+  font-family: 'Inter', sans-serif, system-ui;
+  background-color: #575757; 
+  color: #000000;
+  line-height: 1.6;
+  padding:0;
+  margin: 0;
+}
+
+.hero {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: #aa4545; 
+  max-height: 1100px;  
+  min-height: 100vh;    
+  
+  
+}
+.hero-content {
+  display: block;           
+  align-items: center;     
+  position: relative;       
+  background-color: #ffffff;
+  min-width: 100vw;
+  max-width: 1700px;
+  max-width: 100vw;
+  
+}
+
+.hero-image {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: flex-end;
+  height: 100%;
+  min-width: 100%; 
+  z-index: 1;
+  background-color: #ffffff; 
+  opacity: 1;
+}
+
+.hero-image img {
+  object-fit: cover;
+  object-position: top;
+  margin-left: auto;
+  height: 80%;
+  width: 100%;
+  
+  opacity: 1;  
+}
+
+@media (max-aspect-ratio: 1/1) and ( 600px <= width <= 1024px ) /*vertical*/
+{
+  .hero-image img {object-fit: scale-down;object-position: bottom;}
+}
+
+.hero-text {
+  display: flex;
+  position: absolute; 
+  flex-direction: column;
+  z-index: 2;  
+  background-color: #ffffff;
+  left: 50%;
+  top: 7%;
+  transform: translateX(-50%);
+}
+
+.hero-text h1 { 
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 2.2rem;
+  color: #000000;
+  background-color: #ffffff;
+  margin: 0;
+}
+
+
+
+@media ( 600px <= width <= 1024px ) 
+{
+  .hero-text h1 { color: #8bff48; }
+}
+
+.hero-text p {
+  font-size: 0.8rem;
+  color: #000000;
+  line-height: 0.7rem;
+  background-color: #ffffff;
+  padding-top: 0.4rem;
+  margin: 0;
+}
+
+.about{
+  display: flex;
+  flex-direction: column; /* Текст будет строго под картинкой */
+  width: 100%;
+  height: 100vh;
+  background-color: #643838;
+}
+
+.about-image{
+  position: relative;
+  flex-grow: 1;
+  height: 60vh;
+  width: 100%;
+  background-color: #ffffff;
+  overflow: hidden
+}
+.about-image img{
+  width: 130%;
+  height: 100%;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 1;
+  object-fit: cover; /* Картинка увеличивается, заполняет блок, но не искажается */
+  object-position: bottom center;
+  display: block;
+}
+
+.about-text{
+  padding: 20px;
+  background: rgb(255, 255, 255);
+  z-index: 2; /* Чтобы текст всегда был "над" фоновыми слоями, если нужно */
+  margin-top: -1px;
+}
+
+.about-text h2{
+  background-color: #ffffff;
+  margin: 0;
+}
+
+.about-text p{
+  font-size: 1rem;
+  color: #000000;
+  background-color: #ffffff;
+  margin: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.portfolio {
+  padding: 3040px 0;
+}
+
+.portfolio h2 {
+  font-size: 1.5rem;  
+  border-left: 10px solid #b1b1b1;
+  padding-left: 25px;
+}
+
+
+
+
+
+
+
+@media (max-aspect-ratio: 1/1) and (10241px <= width ) {
+  .hero {
+    /* На мобилках нам не нужно центрировать два блока в ряд */
+    display: block; 
+    min-height: 1000px;
+    background-color: #aa4545;   
+}
+
+  .hero-content {
+  display: block;
+  position: relative;    
+  width: 100vw; 
+  min-height: 900px; 
+  max-height: 1000px;
+  background-color: #85c2eb;   
+  justify-content: center;           
+}
+
+  .hero-text {
+  position: relative;
+  background-color: #643838;
+  z-index: 10;        /* Чтобы текст был поверх картинки */
+  width: 300px;
+  margin: 0 auto;
+  
+}
+
+  .hero-image {
+    position: absolute; 
+    bottom: 0;
+    background-color: #e29d43;
+  }
+
+  .hero-image img {
+    position: absolute;
+    min-width: 100vw;
+    max-width: 100%; /* Картинка не шире экрана */
+    bottom: 0;
+  }
+}
