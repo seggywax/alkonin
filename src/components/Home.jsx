@@ -1,6 +1,6 @@
 import React from 'react';
 import PhotoAvatar from '../assets/mainph.png';
-import AboutImg from '../assets/aboutimg.png';
+import AboutImg from '../assets/AboutImg.png';
 import Gallery from './Gallery';
 import Contact from './Contact';
 
